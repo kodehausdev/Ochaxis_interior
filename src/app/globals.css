@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------
+   Base reset & typography
+-------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-neutral-50 text-neutral-900;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif text-neutral-900;
+  }
+
+  p {
+    @apply text-neutral-700 leading-relaxed;
+  }
+}
+
+/* -----------------------------
+   Reusable layout helpers
+-------------------------------- */
+@layer components {
+  .section {
+    @apply py-24;
+  }
+
+  .section-tight {
+    @apply py-16;
+  }
+
+  .container {
+    @apply mx-auto max-w-7xl px-6 lg:px-12;
+  }
+}

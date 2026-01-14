@@ -1,0 +1,94 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A bright and airy living room with minimalist decor, serving as the hero background.",
+      "imageUrl": "https://images.unsplash.com/photo-1704428381439-5ed443412617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtaW5pbWFsaXN0JTIwbGl2aW5ncm9vbXxlbnwwfHx8fDE3NjgzMjUyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist livingroom"
+    },
+    {
+      "id": "about-us",
+      "description": "A stylishly arranged corner of a room, showing a comfortable armchair, a small table, and a plant.",
+      "imageUrl": "https://images.unsplash.com/photo-1687515006095-44d8a25b4440?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGRldGFpbHxlbnwwfHx8fDE3Njg0MDMyNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interior detail"
+    },
+    {
+      "id": "portfolio-1",
+      "description": "Modern kitchen with sleek, dark cabinets and marble countertops.",
+      "imageUrl": "https://images.unsplash.com/photo-1610177534644-34d881503b83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2ODM5MDM5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "portfolio-2",
+      "description": "Cozy bedroom with plush textiles and a neutral color palette.",
+      "imageUrl": "https://images.unsplash.com/photo-1541004995602-b3e898709909?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb3p5JTIwYmVkcm9vbXxlbnwwfHx8fDE3NjgzODQ0MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy bedroom"
+    },
+    {
+      "id": "portfolio-3",
+      "description": "Spacious living room with a large sectional sofa and floor-to-ceiling windows.",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1556438758-872c68902f60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFjaW91cyUyMGxpdmluZ3Jvb218ZW58MHx8fHwxNzY4NDAzMjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spacious livingroom"
+    },
+    {
+      "id": "portfolio-4",
+      "description": "Luxurious bathroom with a freestanding tub and gold fixtures.",
+      "imageUrl": "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBiYXRocm9vbXxlbnwwfHx8fDE3NjgzMzQ4MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury bathroom"
+    },
+    {
+      "id": "portfolio-5",
+      "description": "Bohemian-style dining area with mixed wooden chairs and hanging plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1546480771-8ef340fc5c84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib2hlbWlhbiUyMGRpbmluZ3xlbnwwfHx8fDE3Njg0MDMyNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bohemian dining"
+    },
+    {
+      "id": "portfolio-6",
+      "description": "Home office with a minimalist desk setup and an ergonomic chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1622579522991-f2c1089b8fc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWluaW1hbGlzdCUyMG9mZmljZXxlbnwwfHx8fDE3Njg0MDIyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist office"
+    },
+    {
+      "id": "quiz-palette-warm",
+      "description": "A color palette of warm neutral colors like beige, cream, and soft brown.",
+      "imageUrl": "https://images.unsplash.com/photo-1614897302050-732c4bbc94b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3YXJtJTIwcGFsZXR0ZXxlbnwwfHx8fDE3Njg0MDMyNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warm palette"
+    },
+    {
+      "id": "quiz-palette-cool",
+      "description": "A color palette of cool and calm colors like soft blues, greys, and white.",
+      "imageUrl": "https://images.unsplash.com/photo-1758802416715-aa1a3e2bcce7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb29sJTIwcGFsZXR0ZXxlbnwwfHx8fDE3Njg0MDMyNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cool palette"
+    },
+    {
+      "id": "quiz-palette-earthy",
+      "description": "A color palette of earthy tones like terracotta, sage green, and sand.",
+      "imageUrl": "https://images.unsplash.com/photo-1762810602195-599ea70234f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlYXJ0aHklMjBwYWxldHRlfGVufDB8fHx8MTc2ODQwMzI1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "earthy palette"
+    },
+    {
+      "id": "quiz-style-minimalist",
+      "description": "An interior in a modern minimalist style.",
+      "imageUrl": "https://images.unsplash.com/photo-1667312939978-64cf31718a6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtaW5pbWFsaXN0JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY4MzQ4NTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist interior"
+    },
+    {
+      "id": "quiz-style-bohemian",
+      "description": "An interior in a bohemian chic style.",
+      "imageUrl": "https://images.unsplash.com/photo-1558603668-6570496b66f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib2hlbWlhbiUyMGludGVyaW9yfGVufDB8fHx8MTc2ODQwMzI1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bohemian interior"
+    },
+    {
+      "id": "quiz-style-industrial",
+      "description": "An interior in an industrial loft style.",
+      "imageUrl": "https://images.unsplash.com/photo-1524061614234-8449637d36ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpbmR1c3RyaWFsJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY4NDAzMjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial interior"
+    },
+    {
+      "id": "quiz-style-scandinavian",
+      "description": "An interior in a Scandinavian style.",
+      "imageUrl": "https://images.unsplash.com/photo-1604578762246-41134e37f9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2FuZGluYXZpYW4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3Njg0MDMyNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scandinavian interior"
+    }
+  ]
+}
